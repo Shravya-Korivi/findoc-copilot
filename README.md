@@ -5,6 +5,14 @@ FinDoc Copilot is a minimal RAG document Q&A application. Upload financial PDFs
 persistent ChromaDB database, and stream grounded answers with source citations
 over Server-Sent Events (SSE).
 
+
+## Live Demo
+
+- **Web App (Vercel):** https://findoc-copilot1.vercel.app
+- **API Docs (Render):** https://findoc-copilot.onrender.com/docs
+
+*(Note: The backend runs on Render's free tier, so the first request after inactivity may take 30–50 seconds to wake up.)*
+
 ## Architecture
 
 - **Backend**: Python 3.11, FastAPI, `pypdf`, ChromaDB, `google-genai` (`gemini-embedding-001` + `gemini-3.5-flash-lite` with model fallback)
